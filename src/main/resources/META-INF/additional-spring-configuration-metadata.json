@@ -1,0 +1,32 @@
+{"properties": [
+  {
+    "name": "jwt.secret",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.secret'"
+  },
+  {
+    "name": "jwt.access-token.expiry-ms",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.access-token.expiry-ms'"
+  },
+  {
+    "name": "jwt.refresh-token.expiry-ms",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.refresh-token.expiry-ms'"
+  },
+  {
+    "name": "jwt.access-token.header",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.access-token.header'"
+  },
+  {
+    "name": "jwt.refresh-token.header",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.refresh-token.header'"
+  },
+  {
+    "name": "jwt.token.prefix",
+    "type": "java.lang.String",
+    "description": "A description for 'jwt.token.prefix'"
+  }
+]}
